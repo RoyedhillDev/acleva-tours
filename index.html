@@ -1,0 +1,1618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Safari website inspired by Royedhill Dev  — Uganda & Rwanda gorilla trekking, Big Five safaris, chimp tracking and lake escapes." />
+  <title>Acleva Tours | Uganda & Rwanda</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="wp-canvas text-slate-900 selection:bg-emerald-200 selection:text-slate-900">
+
+
+  <!-- Hero -->
+  <main id="top">
+    <section class="relative">
+      <div class="absolute inset-0">
+        <img
+          src="https://images.unsplash.com/photo-1547970810-dc1eac37d174?auto=format&fit=crop&w=2400&q=70"
+          alt="Safari vehicle at sunrise"
+          class="h-full w-full object-cover"
+          loading="eager"
+        />
+        <div class="absolute inset-0 bg-gradient-to-b from-slate-950/65 via-slate-950/45 to-slate-950/15"></div>
+      </div>
+
+      <div class="relative mx-auto max-w-6xl px-4 py-14 sm:py-18 lg:py-22">
+        <div class="grid lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-7">
+            <div class="inline-flex items-center gap-2 rounded-full bg-white/90 text-slate-800 border border-white/60 px-3 py-1 text-sm ring-glow">
+              <span class="h-2 w-2 rounded-full bg-emerald-600"></span>
+              Gorilla trekking • Big Five • Chimp tracking
+            </div>
+
+            <h1 class="mt-5 text-4xl sm:text-5xl lg:text-6xl font-head font-semibold tracking-tight text-white">
+              Uganda & Rwanda safaris,
+              <span class="text-emerald-200">crafted</span> by local experts.
+            </h1>
+            <p class="mt-5 text-lg text-white/90 max-w-2xl">
+              WordPress-theme inspired layout with demo content and images. Plan gorilla trekking in Bwindi or Volcanoes,
+              game drives in Murchison, Queen Elizabeth, or Akagera, plus lakeside escapes.
+            </p>
+
+            <div class="mt-8 flex flex-wrap gap-3">
+              <a href="#tours" class="inline-flex items-center justify-center rounded-full bg-emerald-600 px-6 py-3 text-white font-semibold hover:bg-emerald-700 transition focus-ring shadow-sm">
+                Explore Tours
+              </a>
+              <button id="openPlanner" class="inline-flex items-center justify-center rounded-full bg-white/90 px-6 py-3 font-semibold text-slate-900 hover:bg-white transition focus-ring ring-glow">
+                Build an Itinerary
+              </button>
+              <a href="#destinations" class="inline-flex items-center justify-center rounded-full border border-white/60 bg-transparent px-6 py-3 font-semibold text-white hover:bg-white/10 transition focus-ring">
+                Compare Destinations
+              </a>
+            </div>
+
+            <div class="mt-10 grid sm:grid-cols-3 gap-4">
+              <div class="rounded-2xl bg-white/90 border border-white/60 p-4 ring-glow">
+                <div class="text-sm text-slate-600">Average response time</div>
+                <div class="mt-1 text-2xl font-head font-semibold text-slate-900">&lt; 2 hours</div>
+              </div>
+              <div class="rounded-2xl bg-white/90 border border-white/60 p-4 ring-glow">
+                <div class="text-sm text-slate-600">Signature experiences</div>
+                <div class="mt-1 text-2xl font-head font-semibold text-slate-900">Gorillas + Game</div>
+              </div>
+              <div class="rounded-2xl bg-white/90 border border-white/60 p-4 ring-glow">
+                <div class="text-sm text-slate-600">Best months</div>
+                <div class="mt-1 text-2xl font-head font-semibold text-slate-900">Jun–Sep, Dec–Feb</div>
+              </div>
+            </div>
+
+            <div class="mt-10 flex flex-wrap items-center gap-4 text-white/80">
+              <span class="text-xs uppercase tracking-wider">Inspired by classic WordPress themes</span>
+              <span class="h-px w-10 bg-white/30"></span>
+              <div class="flex items-center gap-3 text-sm">
+                <span class="rounded-full bg-white/15 px-3 py-1 border border-white/20">Clean sections</span>
+                <span class="rounded-full bg-white/15 px-3 py-1 border border-white/20">Soft shadows</span>
+                <span class="rounded-full bg-white/15 px-3 py-1 border border-white/20">Strong CTAs</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick quote card -->
+          <div class="lg:col-span-5">
+            <div class="rounded-3xl bg-white border border-white/60 p-6 sm:p-7 card-shadow">
+              <div class="flex items-start justify-between gap-4">
+                <div>
+                  <h2 class="text-xl font-head font-semibold text-slate-900">Quick safari quote</h2>
+                  <p class="mt-1 text-sm text-slate-600">Tell us the basics—get a tailored estimate (demo).</p>
+                </div>
+                <span class="text-xs rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-emerald-800">No obligation</span>
+              </div>
+
+              <form id="quickQuoteForm" class="mt-5 grid gap-3" novalidate>
+                <div class="grid sm:grid-cols-2 gap-3">
+                  <label class="grid gap-1">
+                    <span class="text-sm text-slate-700">Country</span>
+                    <select id="qqCountry" class="focus-ring rounded-xl border border-slate-200 bg-white px-3 py-2">
+                      <option value="UG">Uganda</option>
+                      <option value="RW">Rwanda</option>
+                      <option value="BOTH">Both</option>
+                    </select>
+                  </label>
+                  <label class="grid gap-1">
+                    <span class="text-sm text-slate-700">Days</span>
+                    <input id="qqDays" type="number" min="3" max="21" value="7" class="focus-ring rounded-xl border border-slate-200 bg-white px-3 py-2" />
+                  </label>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-3">
+                  <label class="grid gap-1">
+                    <span class="text-sm text-slate-700">Travel style</span>
+                    <select id="qqStyle" class="focus-ring rounded-xl border border-slate-200 bg-white px-3 py-2">
+                      <option value="mid">Midrange</option>
+                      <option value="lux">Luxury</option>
+                      <option value="adv">Adventure</option>
+                    </select>
+                  </label>
+                  <label class="grid gap-1">
+                    <span class="text-sm text-slate-700">Group size</span>
+                    <select id="qqGroup" class="focus-ring rounded-xl border border-slate-200 bg-white px-3 py-2">
+                      <option value="2">2 people</option>
+                      <option value="4">4 people</option>
+                      <option value="6">6 people</option>
+                      <option value="1">Solo</option>
+                    </select>
+                  </label>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-3">
+                  <label class="grid gap-1">
+                    <span class="text-sm text-slate-700">Email</span>
+                    <input id="qqEmail" type="email" placeholder="you@email.com" class="focus-ring rounded-xl border border-slate-200 bg-white px-3 py-2" />
+                  </label>
+                  <label class="grid gap-1">
+                    <span class="text-sm text-slate-700">Month</span>
+                    <select id="qqMonth" class="focus-ring rounded-xl border border-slate-200 bg-white px-3 py-2">
+                      <option value="Flexible">Flexible</option>
+                      <option>Jan</option><option>Feb</option><option>Mar</option><option>Apr</option><option>May</option><option>Jun</option><option>Jul</option><option>Aug</option><option>Sep</option><option>Oct</option><option>Nov</option><option>Dec</option>
+                    </select>
+                  </label>
+                </div>
+
+                <button class="mt-1 inline-flex items-center justify-center rounded-full bg-emerald-600 px-5 py-3 text-white font-semibold hover:bg-emerald-700 transition focus-ring shadow-sm" type="submit">
+                  Get Estimate
+                </button>
+
+                <div id="qqResult" class="hidden mt-2 rounded-2xl border border-slate-200 bg-slate-50 p-4">
+                  <div class="text-sm text-slate-600">Estimated starting from</div>
+                  <div class="mt-1 text-3xl font-head font-semibold text-slate-900" id="qqPrice">$—</div>
+                  <div class="mt-2 text-sm text-slate-600" id="qqNotes"></div>
+                  <div class="mt-3 flex flex-wrap gap-2">
+                    <button type="button" id="qqSend" class="inline-flex items-center justify-center rounded-full border border-emerald-200 bg-emerald-50 px-4 py-2 font-semibold text-emerald-900 hover:bg-emerald-100 transition focus-ring">
+                      Send to WhatsApp
+                    </button>
+                    <a href="#contact" class="inline-flex items-center justify-center rounded-full border border-slate-200 bg-white px-4 py-2 font-semibold text-slate-800 hover:bg-slate-50 transition focus-ring">
+                      Talk to a planner
+                    </a>
+                  </div>
+                </div>
+
+                <p class="text-xs text-slate-500">
+                  Prices are indicative (permits, seasonality, and lodge choice affect final quote).
+                </p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+
+        <!-- Wave separator -->
+      <svg class="absolute -bottom-1 left-0 right-0 w-full" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="#f8fafc" d="M0,64L60,58.7C120,53,240,43,360,32C480,21,600,11,720,16C840,21,960,43,1080,53.3C1200,64,1320,64,1380,64L1440,64L1440,90L1380,90C1320,90,1200,90,1080,90C960,90,840,90,720,90C600,90,480,90,360,90C240,90,120,90,60,90L0,90Z"></path>
+      </svg>
+    </section>
+
+    <!-- Trust strip -->
+    <section class="bg-slate-50 border-y border-slate-200">
+      <div class="mx-auto max-w-6xl px-4 py-10">
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="rounded-2xl border border-slate-200 bg-white p-5 ring-glow">
+            <div class="text-sm text-slate-600">Licensed operators</div>
+            <div class="mt-1 font-semibold text-slate-900">Registered local partners</div>
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-white p-5 ring-glow">
+            <div class="text-sm text-slate-600">Gorilla permits</div>
+            <div class="mt-1 font-semibold text-slate-900">We secure & advise</div>
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-white p-5 ring-glow">
+            <div class="text-sm text-slate-600">Private safaris</div>
+            <div class="mt-1 font-semibold text-slate-900">Driver-guide included</div>
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-white p-5 ring-glow">
+            <div class="text-sm text-slate-600">Payment options</div>
+            <div class="mt-1 font-semibold text-slate-900">Cards • Bank • Mobile money</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why us (WP style section) -->
+    <section class="bg-white">
+      <div class="mx-auto max-w-6xl px-4 py-16">
+        <div class="grid lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-5">
+            <h2 class="text-3xl sm:text-4xl font-head font-semibold tracking-tight">Why travel with us</h2>
+            <p class="mt-3 text-slate-600">A WordPress-theme inspired layout: clear sections, bold headings, and trust-building content—perfect for a safari company landing page.</p>
+            <div class="mt-7 rounded-2xl border border-slate-200 bg-slate-50 p-5">
+              <div class="text-sm text-slate-600">Best for</div>
+              <div class="mt-2 grid gap-2 text-sm text-slate-800">
+                <div class="flex gap-2"><span class="text-emerald-700">•</span><span>First-time Africa travelers who want smooth logistics</span></div>
+                <div class="flex gap-2"><span class="text-emerald-700">•</span><span>Couples & families seeking private guiding</span></div>
+                <div class="flex gap-2"><span class="text-emerald-700">•</span><span>Photographers who need flexible timing</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="lg:col-span-7">
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div class="rounded-3xl border border-slate-200 bg-white p-6 ring-glow">
+                <div class="h-11 w-11 rounded-2xl bg-emerald-600/10 border border-emerald-600/20 flex items-center justify-center">
+                  <svg class="h-6 w-6 text-emerald-700" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 2l3 7h7l-5.5 4 2.5 7-7-4.5L5 20l2.5-7L2 9h7z" />
+                  </svg>
+                </div>
+                <h3 class="mt-4 font-head font-semibold text-lg">Handpicked routes</h3>
+                <p class="mt-2 text-sm text-slate-600">Balanced drive times, great lodges, and the right park mix—built around your permit dates.</p>
+              </div>
+              <div class="rounded-3xl border border-slate-200 bg-white p-6 ring-glow">
+                <div class="h-11 w-11 rounded-2xl bg-emerald-600/10 border border-emerald-600/20 flex items-center justify-center">
+                  <svg class="h-6 w-6 text-emerald-700" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 11l3 3L22 4" />
+                    <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+                  </svg>
+                </div>
+                <h3 class="mt-4 font-head font-semibold text-lg">Clear proposals</h3>
+                <p class="mt-2 text-sm text-slate-600">Simple inclusions, optional upgrades, and straightforward advice on permits and seasons.</p>
+              </div>
+              <div class="rounded-3xl border border-slate-200 bg-white p-6 ring-glow">
+                <div class="h-11 w-11 rounded-2xl bg-emerald-600/10 border border-emerald-600/20 flex items-center justify-center">
+                  <svg class="h-6 w-6 text-emerald-700" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                    <circle cx="12" cy="7" r="4" />
+                  </svg>
+                </div>
+                <h3 class="mt-4 font-head font-semibold text-lg">Local support</h3>
+                <p class="mt-2 text-sm text-slate-600">Planning from Kampala & Kigali, plus on-trip support and quick answers by WhatsApp.</p>
+              </div>
+              <div class="rounded-3xl border border-slate-200 bg-white p-6 ring-glow">
+                <div class="h-11 w-11 rounded-2xl bg-emerald-600/10 border border-emerald-600/20 flex items-center justify-center">
+                  <svg class="h-6 w-6 text-emerald-700" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  </svg>
+                </div>
+                <h3 class="mt-4 font-head font-semibold text-lg">Safety & reliability</h3>
+                <p class="mt-2 text-sm text-slate-600">Experienced driver-guides, good vehicles, and time-tested park-to-park routing.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tours -->
+    <section id="tours" class="bg-slate-50 border-t border-slate-200">
+      <div class="mx-auto max-w-6xl px-4 py-16">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6">
+          <div>
+            <h2 class="text-3xl sm:text-4xl font-head font-semibold tracking-tight">Popular safari tours</h2>
+            <p class="mt-2 text-slate-600 max-w-2xl">Choose a classic itinerary or use the planner to tailor your own. All tours are private and customizable.</p>
+          </div>
+          <div class="flex flex-wrap gap-2" role="tablist" aria-label="Tour filters">
+            <button class="filterBtn focus-ring rounded-full bg-emerald-600 text-white px-4 py-2 text-sm font-semibold shadow-sm" data-filter="all" aria-pressed="true">All</button>
+            <button class="filterBtn focus-ring rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-50 transition shadow-sm" data-filter="gorilla" aria-pressed="false">Gorillas</button>
+            <button class="filterBtn focus-ring rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-50 transition shadow-sm" data-filter="game" aria-pressed="false">Game drives</button>
+            <button class="filterBtn focus-ring rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-50 transition shadow-sm" data-filter="chimp" aria-pressed="false">Chimp tracking</button>
+            <button class="filterBtn focus-ring rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-50 transition shadow-sm" data-filter="lake" aria-pressed="false">Lakes & relax</button>
+          </div>
+        </div>
+
+        <div class="mt-10 grid md:grid-cols-2 lg:grid-cols-3 gap-6" id="tourGrid">
+          <!-- Card 1 -->
+          <article class="tourCard rounded-3xl overflow-hidden border border-slate-200 bg-white ring-glow" data-tags="gorilla chimp">
+            <div class="relative">
+              <img class="h-44 w-full object-cover" alt="Mountain gorilla" loading="lazy" src="https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=1600&q=70" />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/55 to-transparent"></div>
+              <div class="absolute bottom-3 left-3 flex gap-2">
+                <span class="text-xs rounded-full bg-emerald-600/90 px-2 py-1 text-white">Uganda</span>
+                <span class="text-xs rounded-full bg-white/85 px-2 py-1 text-slate-800">7 days</span>
+              </div>
+            </div>
+            <div class="p-5">
+              <h3 class="text-lg font-head font-semibold">Bwindi Gorillas + Kibale Chimps</h3>
+              <p class="mt-1 text-sm text-slate-600">Gorilla trek, chimp tracking, crater lakes & community visits.</p>
+              <ul class="mt-4 text-sm text-slate-800 grid gap-2">
+                <li class="flex gap-2"><span class="text-emerald-700">•</span>1 gorilla trek permit guidance</li>
+                <li class="flex gap-2"><span class="text-emerald-700">•</span>Kibale Forest chimp trek</li>
+                <li class="flex gap-2"><span class="text-emerald-700">•</span>Midrange or luxury lodges</li>
+              </ul>
+              <div class="mt-5 flex items-center justify-between gap-4">
+                <div>
+                  <div class="text-xs text-slate-500">From</div>
+                  <div class="text-xl font-head font-semibold">$2,450</div>
+                </div>
+                <button class="openTour focus-ring rounded-full bg-emerald-600 px-4 py-2 text-white font-semibold hover:bg-emerald-700 transition shadow-sm" data-tour="Bwindi Gorillas + Kibale Chimps">View details</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="tourCard rounded-3xl overflow-hidden border border-slate-200 bg-white ring-glow" data-tags="game lake">
+            <div class="relative">
+              <img class="h-44 w-full object-cover" alt="Lions in savannah" loading="lazy" src="https://images.unsplash.com/photo-1549366021-9f761d450615?auto=format&fit=crop&w=1600&q=70" />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/55 to-transparent"></div>
+              <div class="absolute bottom-3 left-3 flex gap-2">
+                <span class="text-xs rounded-full bg-emerald-600/90 px-2 py-1 text-white">Rwanda</span>
+                <span class="text-xs rounded-full bg-white/85 px-2 py-1 text-slate-800">5 days</span>
+              </div>
+            </div>
+            <div class="p-5">
+              <h3 class="text-lg font-head font-semibold">Akagera Big Five + Lake Kivu</h3>
+              <p class="mt-1 text-sm text-slate-600">Game drives, boat safari, then unwind on Lake Kivu’s shores.</p>
+              <ul class="mt-4 text-sm text-slate-800 grid gap-2">
+                <li class="flex gap-2"><span class="text-emerald-700">•</span>Akagera day + night drive</li>
+                <li class="flex gap-2"><span class="text-emerald-700">•</span>Boat safari for hippos & birds</li>
+                <li class="flex gap-2"><span class="text-emerald-700">•</span>Kivu sunset & coffee tasting</li>
+              </ul>
+              <div class="mt-5 flex items-center justify-between gap-4">
+                <div>
+                  <div class="text-xs text-slate-500">From</div>
+                  <div class="text-xl font-head font-semibold">$1,690</div>
+                </div>
+                <button class="openTour focus-ring rounded-full bg-emerald-600 px-4 py-2 text-white font-semibold hover:bg-emerald-700 transition shadow-sm" data-tour="Akagera Big Five + Lake Kivu">View details</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="tourCard rounded-3xl overflow-hidden border border-slate-200 bg-white ring-glow" data-tags="gorilla game">
+            <div class="relative">
+              <img class="h-44 w-full object-cover" alt="Safari jeep" loading="lazy" src="https://images.unsplash.com/photo-1508873699372-7aeab60b44c4?auto=format&fit=crop&w=1600&q=70" />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/55 to-transparent"></div>
+              <div class="absolute bottom-3 left-3 flex gap-2">
+                <span class="text-xs rounded-full bg-emerald-600/90 px-2 py-1 text-white">Uganda + Rwanda</span>
+                <span class="text-xs rounded-full bg-white/85 px-2 py-1 text-slate-800">10 days</span>
+              </div>
+            </div>
+            <div class="p-5">
+              <h3 class="text-lg font-head font-semibold">Great Lakes Classic (2 Countries)</h3>
+              <p class="mt-1 text-sm text-slate-600">Murchison Falls, chimps, gorillas, and Kigali culture highlights.</p>
+              <ul class="mt-4 text-sm text-slate-800 grid gap-2">
+                <li class="flex gap-2"><span class="text-emerald-700">•</span>Murchison Falls game + Nile boat</li>
+                <li class="flex gap-2"><span class="text-emerald-700">•</span>Gorilla trek (Bwindi or Volcanoes)</li>
+                <li class="flex gap-2"><span class="text-emerald-700">•</span>Border handling & logistics</li>
+              </ul>
+              <div class="mt-5 flex items-center justify-between gap-4">
+                <div>
+                  <div class="text-xs text-slate-500">From</div>
+                  <div class="text-xl font-head font-semibold">$3,980</div>
+                </div>
+                <button class="openTour focus-ring rounded-full bg-emerald-600 px-4 py-2 text-white font-semibold hover:bg-emerald-700 transition shadow-sm" data-tour="Great Lakes Classic (2 Countries)">View details</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="tourCard rounded-3xl overflow-hidden border border-slate-200 bg-white ring-glow" data-tags="chimp lake">
+            <div class="relative">
+              <img class="h-44 w-full object-cover" alt="Chimpanzee in forest" loading="lazy" src="https://images.unsplash.com/photo-1550409175-6c3e2b54a5d4?auto=format&fit=crop&w=1600&q=70" />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/55 to-transparent"></div>
+              <div class="absolute bottom-3 left-3 flex gap-2">
+                <span class="text-xs rounded-full bg-emerald-600/90 px-2 py-1 text-white">Uganda</span>
+                <span class="text-xs rounded-full bg-white/85 px-2 py-1 text-slate-800">4 days</span>
+              </div>
+            </div>
+            <div class="p-5">
+              <h3 class="text-lg font-head font-semibold">Kibale Chimps + Crater Lakes</h3>
+              <p class="mt-1 text-sm text-slate-600">Short escape with top primate tracking and scenic walks.</p>
+              <ul class="mt-4 text-sm text-slate-800 grid gap-2">
+                <li class="flex gap-2"><span class="text-emerald-700">•</span>Chimp trekking (AM or PM)</li>
+                <li class="flex gap-2"><span class="text-emerald-700">•</span>Bigodi wetland walk</li>
+                <li class="flex gap-2"><span class="text-emerald-700">•</span>Optional hot springs detour</li>
+              </ul>
+              <div class="mt-5 flex items-center justify-between gap-4">
+                <div>
+                  <div class="text-xs text-slate-500">From</div>
+                  <div class="text-xl font-head font-semibold">$980</div>
+                </div>
+                <button class="openTour focus-ring rounded-full bg-emerald-600 px-4 py-2 text-white font-semibold hover:bg-emerald-700 transition shadow-sm" data-tour="Kibale Chimps + Crater Lakes">View details</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="tourCard rounded-3xl overflow-hidden border border-slate-200 bg-white ring-glow" data-tags="gorilla">
+            <div class="relative">
+              <img class="h-44 w-full object-cover" alt="Volcanoes National Park landscape" loading="lazy" src="https://images.unsplash.com/photo-1551632436-cbf8dd35adfa?auto=format&fit=crop&w=1600&q=70" />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/55 to-transparent"></div>
+              <div class="absolute bottom-3 left-3 flex gap-2">
+                <span class="text-xs rounded-full bg-emerald-600/90 px-2 py-1 text-white">Rwanda</span>
+                <span class="text-xs rounded-full bg-white/85 px-2 py-1 text-slate-800">3 days</span>
+              </div>
+            </div>
+            <div class="p-5">
+              <h3 class="text-lg font-head font-semibold">Volcanoes Gorilla Trek Express</h3>
+              <p class="mt-1 text-sm text-slate-600">Efficient Kigali pickup, gorilla trek, and optional golden monkeys.</p>
+              <ul class="mt-4 text-sm text-slate-800 grid gap-2">
+                <li class="flex gap-2"><span class="text-emerald-700">•</span>Fast logistics from Kigali</li>
+                <li class="flex gap-2"><span class="text-emerald-700">•</span>Permit planning & packing tips</li>
+                <li class="flex gap-2"><span class="text-emerald-700">•</span>Great for short trips</li>
+              </ul>
+              <div class="mt-5 flex items-center justify-between gap-4">
+                <div>
+                  <div class="text-xs text-slate-500">From</div>
+                  <div class="text-xl font-head font-semibold">$2,150</div>
+                </div>
+                <button class="openTour focus-ring rounded-full bg-emerald-600 px-4 py-2 text-white font-semibold hover:bg-emerald-700 transition shadow-sm" data-tour="Volcanoes Gorilla Trek Express">View details</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="tourCard rounded-3xl overflow-hidden border border-slate-200 bg-white ring-glow" data-tags="game">
+            <div class="relative">
+              <img class="h-44 w-full object-cover" alt="Elephants near water" loading="lazy" src="https://images.unsplash.com/photo-1549366021-9f761d450615?auto=format&fit=crop&w=1600&q=70" />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/55 to-transparent"></div>
+              <div class="absolute bottom-3 left-3 flex gap-2">
+                <span class="text-xs rounded-full bg-emerald-600/90 px-2 py-1 text-white">Uganda</span>
+                <span class="text-xs rounded-full bg-white/85 px-2 py-1 text-slate-800">6 days</span>
+              </div>
+            </div>
+            <div class="p-5">
+              <h3 class="text-lg font-head font-semibold">Murchison Falls Safari</h3>
+              <p class="mt-1 text-sm text-slate-600">Classic Uganda wildlife with the Nile boat cruise to the falls.</p>
+              <ul class="mt-4 text-sm text-slate-800 grid gap-2">
+                <li class="flex gap-2"><span class="text-emerald-700">•</span>2 game drives + boat cruise</li>
+                <li class="flex gap-2"><span class="text-emerald-700">•</span>Rhino tracking at Ziwa (optional)</li>
+                <li class="flex gap-2"><span class="text-emerald-700">•</span>Comfortable lodges & tented camps</li>
+              </ul>
+              <div class="mt-5 flex items-center justify-between gap-4">
+                <div>
+                  <div class="text-xs text-slate-500">From</div>
+                  <div class="text-xl font-head font-semibold">$1,420</div>
+                </div>
+                <button class="openTour focus-ring rounded-full bg-emerald-600 px-4 py-2 text-white font-semibold hover:bg-emerald-700 transition shadow-sm" data-tour="Murchison Falls Safari">View details</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="mt-10 rounded-3xl border border-slate-200 bg-white p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 ring-glow">
+          <div>
+            <h3 class="text-xl font-head font-semibold">Prefer something custom?</h3>
+            <p class="mt-1 text-slate-600">Tell us your dates, pace, and interests—we’ll propose the best route and lodges.</p>
+          </div>
+          <div class="flex flex-wrap gap-3">
+            <button id="openPlanner2" class="focus-ring rounded-full border border-emerald-200 bg-emerald-50 px-5 py-3 font-semibold text-emerald-900 hover:bg-emerald-100 transition shadow-sm">Use itinerary builder</button>
+            <a href="#contact" class="focus-ring rounded-full bg-emerald-600 px-5 py-3 font-semibold text-white hover:bg-emerald-700 transition shadow-sm">Contact a specialist</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Destinations -->
+    <section id="destinations" class="bg-white border-t border-slate-200">
+      <div class="mx-auto max-w-6xl px-4 py-16">
+        <div class="grid lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-5">
+            <h2 class="text-3xl sm:text-4xl font-head font-semibold tracking-tight">Uganda vs Rwanda</h2>
+            <p class="mt-2 text-slate-600">Both are exceptional for primates and scenery. Here’s a quick comparison to match your style.</p>
+
+            <div class="mt-6 flex flex-wrap gap-2" role="tablist" aria-label="Destination tabs">
+              <button class="destTab focus-ring rounded-full bg-emerald-600 text-white px-4 py-2 text-sm font-semibold shadow-sm" data-dest="UG" aria-selected="true" role="tab">Uganda</button>
+              <button class="destTab focus-ring rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-50 transition shadow-sm" data-dest="RW" aria-selected="false" role="tab">Rwanda</button>
+              <button class="destTab focus-ring rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-50 transition shadow-sm" data-dest="BOTH" aria-selected="false" role="tab">Combine</button>
+            </div>
+
+            <div id="destPanel" class="mt-6 rounded-3xl border border-slate-200 bg-slate-50 p-6">
+              <!-- Filled by JS -->
+            </div>
+
+            <div class="mt-6 grid sm:grid-cols-2 gap-4">
+              <div class="rounded-2xl border border-slate-200 bg-white p-4 ring-glow">
+                <div class="text-sm text-slate-600">Top picks</div>
+                <div class="mt-2 text-sm" id="destTopPicks"></div>
+              </div>
+              <div class="rounded-2xl border border-slate-200 bg-white p-4 ring-glow">
+                <div class="text-sm text-slate-600">Best for</div>
+                <div class="mt-2 text-sm" id="destBestFor"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <div class="grid sm:grid-cols-2 gap-6">
+              <div class="rounded-3xl overflow-hidden border border-slate-200 bg-white ring-glow">
+                <img class="h-52 w-full object-cover" alt="Bwindi forest" loading="lazy" src="https://images.unsplash.com/photo-1581822261290-991b38693d1b?auto=format&fit=crop&w=1600&q=70" />
+                <div class="p-5">
+                  <div class="text-sm text-slate-600">Uganda highlight</div>
+                  <div class="mt-1 text-lg font-head font-semibold">Bwindi Impenetrable Forest</div>
+                  <p class="mt-2 text-sm text-slate-600">Dense rainforest, world-renowned gorilla trekking, and vibrant communities.</p>
+                </div>
+              </div>
+              <div class="rounded-3xl overflow-hidden border border-slate-200 bg-white ring-glow">
+                <img class="h-52 w-full object-cover" alt="Rwanda hills" loading="lazy" src="https://images.unsplash.com/photo-1551632436-cbf8dd35adfa?auto=format&fit=crop&w=1600&q=70" />
+                <div class="p-5">
+                  <div class="text-sm text-slate-600">Rwanda highlight</div>
+                  <div class="mt-1 text-lg font-head font-semibold">Volcanoes National Park</div>
+                  <p class="mt-2 text-sm text-slate-600">High-altitude bamboo forests, premium lodges, and efficient access from Kigali.</p>
+                </div>
+              </div>
+              <div class="rounded-3xl overflow-hidden border border-slate-200 bg-white sm:col-span-2 ring-glow">
+                <div class="p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                  <div>
+                    <div class="text-sm text-slate-600">Not sure which to choose?</div>
+                    <div class="mt-1 text-lg font-head font-semibold">We’ll recommend based on permits, pace, and budget.</div>
+                  </div>
+                  <button id="openQuote3" class="focus-ring rounded-full bg-emerald-600 px-6 py-3 font-semibold text-white hover:bg-emerald-700 transition shadow-sm">Get expert advice</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-6 grid sm:grid-cols-3 gap-4">
+              <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4 ring-glow">
+                <div class="font-semibold">Gorilla trekking</div>
+                <div class="mt-1 text-sm text-slate-600">Bwindi or Volcanoes—different vibe, same awe.</div>
+              </div>
+              <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4 ring-glow">
+                <div class="font-semibold">Game drives</div>
+                <div class="mt-1 text-sm text-slate-600">Murchison / Queen Elizabeth or Akagera.</div>
+              </div>
+              <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4 ring-glow">
+                <div class="font-semibold">Scenic relax</div>
+                <div class="mt-1 text-sm text-slate-600">Lake Bunyonyi, Lake Kivu, crater lakes.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Itinerary builder promo -->
+    <section class="bg-slate-50 border-t border-slate-200">
+      <div class="mx-auto max-w-6xl px-4 py-16">
+        <div class="rounded-3xl border border-slate-200 bg-white p-6 sm:p-10 ring-glow">
+          <div class="grid lg:grid-cols-12 gap-8 items-start">
+            <div class="lg:col-span-5">
+              <h2 class="text-3xl sm:text-4xl font-head font-semibold tracking-tight">Build your itinerary</h2>
+              <p class="mt-2 text-slate-600">Select your interests and get a sample route + estimate. Then send it to WhatsApp or email.</p>
+              <div class="mt-6 flex flex-wrap gap-3">
+                <button id="openPlanner3" class="focus-ring rounded-full bg-emerald-600 px-6 py-3 text-white font-semibold hover:bg-emerald-700 transition shadow-sm">Open Planner</button>
+                <a href="#contact" class="focus-ring rounded-full border border-slate-200 bg-white px-6 py-3 font-semibold text-slate-800 hover:bg-slate-50 transition shadow-sm">Ask a specialist</a>
+              </div>
+
+              <div class="mt-8 rounded-2xl border border-slate-200 bg-slate-50 p-5">
+                <div class="text-sm text-slate-600">Tip</div>
+                <div class="mt-2 text-sm text-slate-800">Gorilla permits can sell out in peak months. Booking early gives you better trek dates and lodge choice.</div>
+              </div>
+            </div>
+            <div class="lg:col-span-7">
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div class="rounded-3xl border border-slate-200 bg-white p-6 ring-glow">
+                  <div class="text-sm text-slate-600">Sample highlight</div>
+                  <div class="mt-1 text-lg font-head font-semibold">Gorillas at dawn</div>
+                  <p class="mt-2 text-sm text-slate-600">Early briefing, forest trek, and an hour with a family group—one of Africa’s rarest encounters.</p>
+                </div>
+                <div class="rounded-3xl border border-slate-200 bg-white p-6 ring-glow">
+                  <div class="text-sm text-slate-600">Sample highlight</div>
+                  <div class="mt-1 text-lg font-head font-semibold">Boat safari sunsets</div>
+                  <p class="mt-2 text-sm text-slate-600">Hippos, crocodiles, and golden light on the Nile or Lake Ihema—perfect for photographers.</p>
+                </div>
+                <div class="rounded-3xl border border-slate-200 bg-slate-50 p-6 sm:col-span-2 ring-glow">
+                  <div class="text-sm text-slate-600">What’s included</div>
+                  <div class="mt-3 grid sm:grid-cols-2 gap-2 text-sm text-slate-800">
+                    <div class="flex gap-2"><span class="text-emerald-700">•</span>Private 4x4 with pop-up roof (where applicable)</div>
+                    <div class="flex gap-2"><span class="text-emerald-700">•</span>English-speaking driver-guide</div>
+                    <div class="flex gap-2"><span class="text-emerald-700">•</span>Park entry, activities (as listed)</div>
+                    <div class="flex gap-2"><span class="text-emerald-700">•</span>Handpicked lodges & meals</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="bg-white border-t border-slate-200">
+      <div class="mx-auto max-w-6xl px-4 py-16">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6">
+          <div>
+            <h2 class="text-3xl sm:text-4xl font-head font-semibold tracking-tight">Safari gallery</h2>
+            <p class="mt-2 text-slate-600">Demo images inspired by typical WordPress safari sites—tap an image to enlarge.</p>
+          </div>
+          <div class="text-sm text-slate-500">Tap an image to enlarge</div>
+        </div>
+
+        <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-4" id="galleryGrid">
+          <!-- Images injected by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="bg-slate-50 border-t border-slate-200">
+      <div class="mx-auto max-w-6xl px-4 py-16">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6">
+          <div>
+            <h2 class="text-3xl sm:text-4xl font-head font-semibold tracking-tight">Traveler stories</h2>
+            <p class="mt-2 text-slate-600">Realistic pacing, great guides, and thoughtful logistics—what guests appreciate most (demo).</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <button id="tPrev" class="focus-ring rounded-full border border-slate-200 bg-white px-5 py-2.5 font-semibold hover:bg-slate-50 transition shadow-sm" aria-label="Previous testimonial">Prev</button>
+            <button id="tNext" class="focus-ring rounded-full bg-emerald-600 px-5 py-2.5 text-white font-semibold hover:bg-emerald-700 transition shadow-sm" aria-label="Next testimonial">Next</button>
+          </div>
+        </div>
+
+        <div class="mt-10 rounded-3xl border border-slate-200 bg-white p-6 sm:p-8 ring-glow">
+          <div class="grid lg:grid-cols-12 gap-8 items-start">
+            <div class="lg:col-span-5">
+              <div class="text-sm text-slate-600">Featured review</div>
+              <div class="mt-2 text-2xl font-head font-semibold" id="tTitle">—</div>
+              <div class="mt-4 text-slate-800" id="tBody">—</div>
+              <div class="mt-6 flex items-center gap-3">
+                <div class="h-10 w-10 rounded-2xl bg-emerald-600/10 border border-emerald-600/20 flex items-center justify-center font-semibold text-emerald-800" id="tAvatar">—</div>
+                <div>
+                  <div class="font-semibold" id="tName">—</div>
+                  <div class="text-sm text-slate-500" id="tMeta">—</div>
+                </div>
+              </div>
+            </div>
+            <div class="lg:col-span-7">
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div class="rounded-2xl border border-slate-200 bg-slate-50 p-5 ring-glow">
+                  <div class="text-sm text-slate-600">What we optimize</div>
+                  <ul class="mt-3 grid gap-2 text-sm text-slate-800">
+                    <li class="flex gap-2"><span class="text-emerald-700">•</span>Drive time vs safari time</li>
+                    <li class="flex gap-2"><span class="text-emerald-700">•</span>Permit dates & trek fitness</li>
+                    <li class="flex gap-2"><span class="text-emerald-700">•</span>Photo-friendly schedules</li>
+                    <li class="flex gap-2"><span class="text-emerald-700">•</span>Comfort, safety, and value</li>
+                  </ul>
+                </div>
+                <div class="rounded-2xl border border-slate-200 bg-slate-50 p-5 ring-glow">
+                  <div class="text-sm text-slate-600">Perfect for</div>
+                  <ul class="mt-3 grid gap-2 text-sm text-slate-800">
+                    <li class="flex gap-2"><span class="text-emerald-700">•</span>First-time Africa trips</li>
+                    <li class="flex gap-2"><span class="text-emerald-700">•</span>Honeymoons & anniversaries</li>
+                    <li class="flex gap-2"><span class="text-emerald-700">•</span>Families with older kids</li>
+                    <li class="flex gap-2"><span class="text-emerald-700">•</span>Birders & photographers</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="mt-4 text-xs text-slate-500">Testimonials are sample content for this demo page.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="bg-white border-t border-slate-200">
+      <div class="mx-auto max-w-6xl px-4 py-16">
+        <div class="grid lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-5">
+            <h2 class="text-3xl sm:text-4xl font-head font-semibold tracking-tight">Frequently asked questions</h2>
+            <p class="mt-2 text-slate-600">Quick answers on permits, seasons, and what to pack.</p>
+            <div class="mt-6 rounded-2xl border border-slate-200 bg-slate-50 p-5 ring-glow">
+              <div class="text-sm text-slate-600">Still unsure?</div>
+              <div class="mt-2 text-sm text-slate-800">Message us and we’ll recommend the best country and route for your dates.</div>
+              <button id="openQuote4" class="mt-4 focus-ring inline-flex items-center justify-center rounded-full bg-emerald-600 px-5 py-2.5 text-white font-semibold hover:bg-emerald-700 transition shadow-sm">Ask a question</button>
+            </div>
+          </div>
+          <div class="lg:col-span-7">
+            <div class="grid gap-3" id="faqList">
+              <!-- FAQ items injected by JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="bg-slate-50 border-t border-slate-200">
+      <div class="mx-auto max-w-6xl px-4 py-16">
+        <div class="grid lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-5">
+            <h2 class="text-3xl sm:text-4xl font-head font-semibold tracking-tight">Plan your safari</h2>
+            <p class="mt-2 text-slate-600">Share your dates and interests. We’ll send a clear proposal with options.</p>
+
+            <div class="mt-6 grid gap-3">
+              <a id="whatsAppCard" href="#" class="focus-ring rounded-2xl border border-emerald-200 bg-emerald-50 p-5 hover:bg-emerald-100 transition ring-glow">
+                <div class="flex items-center justify-between gap-4">
+                  <div>
+                    <div class="font-semibold text-slate-900">WhatsApp</div>
+                    <div class="mt-1 text-sm text-slate-700">Fast planning, quick answers, easy sharing.</div>
+                  </div>
+                  <span class="text-emerald-900 font-semibold">Message →</span>
+                </div>
+              </a>
+
+              <div class="rounded-2xl border border-slate-200 bg-white p-5 ring-glow">
+                <div class="font-semibold">Email</div>
+                <div class="mt-1 text-sm text-slate-600">hello@greatlakessafaris.example</div>
+              </div>
+
+              <div class="rounded-2xl border border-slate-200 bg-white p-5 ring-glow">
+                <div class="font-semibold">Where we operate</div>
+                <div class="mt-1 text-sm text-slate-600">Uganda (Kampala) • Rwanda (Kigali) • Cross-border trips</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <div class="rounded-3xl border border-slate-200 bg-white p-6 sm:p-8 ring-glow">
+              <div class="flex items-start justify-between gap-6">
+                <div>
+                  <h3 class="text-xl font-head font-semibold">Send your travel details</h3>
+                  <p class="mt-1 text-sm text-slate-600">We respond with a recommended route + permit and lodge guidance.</p>
+                </div>
+                <span class="hidden sm:inline text-xs rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-slate-700">Typically replies same day</span>
+              </div>
+
+              <form id="contactForm" class="mt-6 grid gap-4" novalidate>
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <label class="grid gap-1">
+                    <span class="text-sm text-slate-700">Name</span>
+                    <input id="cName" type="text" class="focus-ring rounded-xl border border-slate-200 bg-white px-3 py-2" placeholder="Your name" required />
+                  </label>
+                  <label class="grid gap-1">
+                    <span class="text-sm text-slate-700">Email</span>
+                    <input id="cEmail" type="email" class="focus-ring rounded-xl border border-slate-200 bg-white px-3 py-2" placeholder="you@email.com" required />
+                  </label>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <label class="grid gap-1">
+                    <span class="text-sm text-slate-700">Interested in</span>
+                    <select id="cCountry" class="focus-ring rounded-xl border border-slate-200 bg-white px-3 py-2" required>
+                      <option value="">Select…</option>
+                      <option value="Uganda">Uganda safari</option>
+                      <option value="Rwanda">Rwanda safari</option>
+                      <option value="Uganda + Rwanda">Uganda + Rwanda</option>
+                    </select>
+                  </label>
+                  <label class="grid gap-1">
+                    <span class="text-sm text-slate-700">Travel month</span>
+                    <input id="cMonth" type="text" class="focus-ring rounded-xl border border-slate-200 bg-white px-3 py-2" placeholder="e.g., Aug 2026" />
+                  </label>
+                </div>
+
+                <label class="grid gap-1">
+                  <span class="text-sm text-slate-700">Message</span>
+                  <textarea id="cMsg" rows="5" class="focus-ring rounded-xl border border-slate-200 bg-white px-3 py-2" placeholder="Tell us your dates, number of travelers, and must-see experiences (gorillas, game drives, chimps, Lake Kivu/Bunyonyi…)" required></textarea>
+                </label>
+
+                <div class="flex flex-col sm:flex-row gap-3 sm:items-center sm:justify-between">
+                  <button type="submit" class="focus-ring inline-flex items-center justify-center rounded-full bg-emerald-600 px-6 py-3 text-white font-semibold hover:bg-emerald-700 transition shadow-sm">
+                    Send Inquiry
+                  </button>
+                  <div class="text-xs text-slate-500">By submitting, you agree to be contacted about this request.</div>
+                </div>
+
+                <div id="contactStatus" class="hidden rounded-2xl border border-slate-200 bg-slate-50 p-4 text-sm"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <footer class="mt-14 pt-10 border-t border-slate-200 text-sm text-slate-500">
+          <div class="grid md:grid-cols-4 gap-8">
+            <div>
+              <div class="font-head font-semibold text-slate-900">Great Lakes Safaris</div>
+              <p class="mt-2 text-sm">Demo single-page website inspired by WordPress theme styling. Replace demo text and WhatsApp number for production.</p>
+            </div>
+            <div>
+              <div class="font-semibold text-slate-900">Destinations</div>
+              <div class="mt-2 grid gap-2">
+                <a class="hover:text-slate-800 transition" href="#destinations">Uganda</a>
+                <a class="hover:text-slate-800 transition" href="#destinations">Rwanda</a>
+                <a class="hover:text-slate-800 transition" href="#destinations">Combine</a>
+              </div>
+            </div>
+            <div>
+              <div class="font-semibold text-slate-900">Explore</div>
+              <div class="mt-2 grid gap-2">
+                <a class="hover:text-slate-800 transition" href="#tours">Tours</a>
+                <a class="hover:text-slate-800 transition" href="#gallery">Gallery</a>
+                <a class="hover:text-slate-800 transition" href="#faq">FAQ</a>
+              </div>
+            </div>
+            <div>
+              <div class="font-semibold text-slate-900">Contact</div>
+              <div class="mt-2 grid gap-2">
+                <a class="hover:text-slate-800 transition" href="mailto:hello@greatlakessafaris.example">hello@greatlakessafaris.example</a>
+                <a class="hover:text-slate-800 transition" href="#" id="whatsAppFooter">WhatsApp us</a>
+                <a class="hover:text-slate-800 transition" href="#top">Back to top</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-3">
+            <div>© <span id="year"></span> Great Lakes Safaris. Demo single-page site.</div>
+            <div class="flex flex-wrap gap-4">
+              <a href="#tours" class="hover:text-slate-800 transition">Tours</a>
+              <a href="#destinations" class="hover:text-slate-800 transition">Destinations</a>
+              <a href="#contact" class="hover:text-slate-800 transition">Contact</a>
+            </div>
+          </div>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- Tour details modal -->
+  <div id="tourModal" class="fixed inset-0 z-50 hidden" aria-hidden="true">
+    <div class="absolute inset-0 lb-backdrop" data-close="true"></div>
+    <div class="relative mx-auto max-w-2xl px-4 py-10">
+      <div class="rounded-3xl border border-slate-200 bg-white p-6 sm:p-7 card-shadow">
+        <div class="flex items-start justify-between gap-4">
+          <div>
+            <div class="text-sm text-slate-600">Tour details</div>
+            <h3 class="mt-1 text-2xl font-head font-semibold" id="tmTitle">—</h3>
+          </div>
+          <button class="focus-ring rounded-xl border border-slate-200 bg-white px-3 py-2 hover:bg-slate-50 transition" data-close="true" aria-label="Close">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18" /><path d="m6 6 12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="mt-5 grid gap-4">
+          <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+            <div class="text-sm text-slate-600">Typical highlights</div>
+            <ul class="mt-2 grid gap-2 text-sm text-slate-800" id="tmBullets"></ul>
+          </div>
+
+          <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+            <div class="text-sm text-slate-600">Good to know</div>
+            <div class="mt-2 text-sm text-slate-800" id="tmNote"></div>
+          </div>
+
+          <div class="flex flex-wrap gap-2">
+            <button id="tmToQuote" class="focus-ring rounded-full bg-emerald-600 px-5 py-2.5 text-white font-semibold hover:bg-emerald-700 transition shadow-sm">Request this tour</button>
+            <button data-close="true" class="focus-ring rounded-full border border-slate-200 bg-white px-5 py-2.5 font-semibold text-slate-800 hover:bg-slate-50 transition shadow-sm">Keep browsing</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Planner modal -->
+  <div id="plannerModal" class="fixed inset-0 z-50 hidden" aria-hidden="true">
+    <div class="absolute inset-0 lb-backdrop" data-close="true"></div>
+    <div class="relative mx-auto max-w-4xl px-4 py-10">
+      <div class="rounded-3xl border border-slate-200 bg-white p-6 sm:p-7 card-shadow">
+        <div class="flex items-start justify-between gap-4">
+          <div>
+            <div class="text-sm text-slate-600">Itinerary builder</div>
+            <h3 class="mt-1 text-2xl font-head font-semibold">Design a safari in minutes</h3>
+          </div>
+          <button class="focus-ring rounded-xl border border-slate-200 bg-white px-3 py-2 hover:bg-slate-50 transition" data-close="true" aria-label="Close">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18" /><path d="m6 6 12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="mt-6 grid lg:grid-cols-12 gap-6">
+          <form id="plannerForm" class="lg:col-span-5 grid gap-4" novalidate>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-1 gap-4">
+              <label class="grid gap-1">
+                <span class="text-sm text-slate-700">Country</span>
+                <select id="pCountry" class="focus-ring rounded-xl border border-slate-200 bg-white px-3 py-2">
+                  <option value="UG">Uganda</option>
+                  <option value="RW">Rwanda</option>
+                  <option value="BOTH">Uganda + Rwanda</option>
+                </select>
+              </label>
+              <label class="grid gap-1">
+                <span class="text-sm text-slate-700">Trip length (days)</span>
+                <input id="pDays" type="range" min="3" max="16" value="8" class="w-full" />
+                <div class="text-sm text-slate-600">Selected: <span class="font-semibold text-slate-900" id="pDaysLabel">8</span> days</div>
+              </label>
+            </div>
+
+            <fieldset class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+              <legend class="px-2 text-sm text-slate-600">Interests</legend>
+              <div class="mt-2 grid gap-2 text-sm">
+                <label class="flex items-center gap-2"><input class="accent-emerald-600" type="checkbox" value="gorilla" checked /> Gorillas</label>
+                <label class="flex items-center gap-2"><input class="accent-emerald-600" type="checkbox" value="chimp" checked /> Chimp tracking</label>
+                <label class="flex items-center gap-2"><input class="accent-emerald-600" type="checkbox" value="game" checked /> Game drives</label>
+                <label class="flex items-center gap-2"><input class="accent-emerald-600" type="checkbox" value="lake" /> Lakeside relax</label>
+                <label class="flex items-center gap-2"><input class="accent-emerald-600" type="checkbox" value="culture" /> Culture & food</label>
+              </div>
+            </fieldset>
+
+            <label class="grid gap-1">
+              <span class="text-sm text-slate-700">Travel style</span>
+              <select id="pStyle" class="focus-ring rounded-xl border border-slate-200 bg-white px-3 py-2">
+                <option value="mid">Midrange</option>
+                <option value="lux">Luxury</option>
+                <option value="adv">Adventure</option>
+              </select>
+            </label>
+
+            <div class="grid sm:grid-cols-2 gap-3">
+              <button type="submit" class="focus-ring rounded-full bg-emerald-600 px-5 py-3 text-white font-semibold hover:bg-emerald-700 transition shadow-sm">Generate plan</button>
+              <button type="button" id="plannerWhatsApp" class="focus-ring rounded-full border border-emerald-200 bg-emerald-50 px-5 py-3 font-semibold text-emerald-900 hover:bg-emerald-100 transition shadow-sm">Send to WhatsApp</button>
+            </div>
+
+            <div class="text-xs text-slate-500">This tool provides a sample route. We’ll refine it around permits and lodge availability.</div>
+          </form>
+
+          <div class="lg:col-span-7 grid gap-4">
+            <div class="rounded-2xl border border-slate-200 bg-slate-50 p-5 ring-glow">
+              <div class="flex flex-wrap items-start justify-between gap-4">
+                <div>
+                  <div class="text-sm text-slate-600">Your sample itinerary</div>
+                  <div class="mt-1 text-xl font-head font-semibold" id="pTitle">8-day safari (sample)</div>
+                </div>
+                <div class="text-right">
+                  <div class="text-xs text-slate-500">Estimated from</div>
+                  <div class="text-2xl font-head font-semibold" id="pPrice">$—</div>
+                </div>
+              </div>
+              <div class="mt-4 text-sm text-slate-800" id="pSummary">Choose options and click “Generate plan”.</div>
+            </div>
+
+            <div class="rounded-2xl border border-slate-200 bg-white p-5 ring-glow">
+              <div class="text-sm text-slate-600">Day-by-day outline</div>
+              <ol class="mt-3 grid gap-2 text-sm text-slate-800" id="pDaysList"></ol>
+            </div>
+
+            <div class="rounded-2xl border border-slate-200 bg-slate-50 p-5 ring-glow">
+              <div class="text-sm text-slate-600">What affects price most</div>
+              <div class="mt-3 grid sm:grid-cols-2 gap-2 text-sm text-slate-800">
+                <div class="flex gap-2"><span class="text-emerald-700">•</span>Gorilla permit availability</div>
+                <div class="flex gap-2"><span class="text-emerald-700">•</span>Lodge category & season</div>
+                <div class="flex gap-2"><span class="text-emerald-700">•</span>Domestic flights vs driving</div>
+                <div class="flex gap-2"><span class="text-emerald-700">•</span>Group size & vehicle choice</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="fixed inset-0 z-50 hidden" aria-hidden="true">
+    <div class="absolute inset-0 lb-backdrop" data-close="true"></div>
+    <div class="relative mx-auto max-w-5xl px-4 py-10">
+      <figure class="rounded-3xl overflow-hidden border border-slate-200 bg-white card-shadow">
+        <img id="lbImg" alt="" class="w-full max-h-[75vh] object-contain bg-slate-950" />
+        <figcaption class="p-4 sm:p-5 text-sm text-slate-700 flex items-center justify-between gap-4">
+          <span id="lbCap">—</span>
+          <button class="focus-ring rounded-full border border-slate-200 bg-white px-4 py-2 hover:bg-slate-50 transition" data-close="true">Close</button>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="fixed bottom-4 right-4 z-50 hidden">
+    <div class="rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm card-shadow">
+      <div class="font-semibold text-slate-900" id="toastTitle">Saved</div>
+      <div class="text-slate-600" id="toastBody">—</div>
+    </div>
+  </div>
+
+<script>
+    // ---------- Utilities ----------
+    const $ = (sel, el=document) => el.querySelector(sel);
+    const $$ = (sel, el=document) => Array.from(el.querySelectorAll(sel));
+
+    const fmtUSD = (n) => {
+      try {
+        return new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }).format(n);
+      } catch {
+        return `$${Math.round(n).toLocaleString()}`;
+      }
+    };
+
+    const toast = (title, body) => {
+      const t = $('#toast');
+      $('#toastTitle').textContent = title;
+      $('#toastBody').textContent = body;
+      t.classList.remove('hidden');
+      clearTimeout(toast._timer);
+      toast._timer = setTimeout(() => t.classList.add('hidden'), 3200);
+    };
+
+    const isValidEmail = (email) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(email || '').trim());
+
+    // ---------- Mobile menu ----------
+    const menuBtn = $('#menuBtn');
+    const mobileMenu = $('#mobileMenu');
+    const closeMobileMenu = () => {
+      mobileMenu.classList.add('hidden');
+      menuBtn.setAttribute('aria-expanded', 'false');
+    };
+    menuBtn?.addEventListener('click', () => {
+      const open = mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden');
+      menuBtn.setAttribute('aria-expanded', String(open));
+    });
+    $$('#mobileMenu a').forEach(a => a.addEventListener('click', closeMobileMenu));
+
+    // ---------- WhatsApp links ----------
+    // NOTE: Placeholder number. Replace with real WhatsApp number in international format.
+    const WA_NUMBER = '256700000000'; // Uganda example
+    const waUrl = (text) => `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`;
+
+    const setWhatsAppLinks = () => {
+      const base = "Hi! I’m interested in a Uganda/Rwanda safari. Can you help me plan?";
+      const href = waUrl(base);
+      ['whatsAppLinkTop','whatsAppCard','whatsAppFooter'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.href = href;
+      });
+    };
+
+    // ---------- Quick quote ----------
+    const basePerDay = {
+      mid: 290,
+      lux: 520,
+      adv: 220
+    };
+
+    const permitAdders = {
+      UG: 900,   // gorilla permit indicative
+      RW: 1500,  // gorilla permit indicative
+      BOTH: 1700
+    };
+
+    const countryMultiplier = {
+      UG: 1.0,
+      RW: 1.15,
+      BOTH: 1.25
+    };
+
+    function estimateTrip({ country, days, style, group }) {
+      const d = Math.max(3, Math.min(21, Number(days) || 7));
+      const g = Math.max(1, Number(group) || 2);
+      const perDay = basePerDay[style] || basePerDay.mid;
+
+      // group discount: larger groups can share vehicle/guide
+      const groupFactor = g === 1 ? 1.15 : g <= 2 ? 1.0 : g <= 4 ? 0.92 : 0.88;
+
+      const permit = permitAdders[country] || 0;
+      const total = (perDay * d * (countryMultiplier[country] || 1)) * groupFactor + permit;
+      const note = `Includes a typical permit allowance and private guiding. Final quote depends on lodge choice, season, and permits.`;
+      return { total: Math.round(total), note, d, g };
+    }
+
+    const qqForm = $('#quickQuoteForm');
+    const qqResult = $('#qqResult');
+    const qqPrice = $('#qqPrice');
+    const qqNotes = $('#qqNotes');
+    const qqSend = $('#qqSend');
+
+    let lastQuickQuote = null;
+
+    qqForm?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const country = $('#qqCountry').value;
+      const days = $('#qqDays').value;
+      const style = $('#qqStyle').value;
+      const group = $('#qqGroup').value;
+      const email = $('#qqEmail').value.trim();
+      const month = $('#qqMonth').value;
+
+      if (email && !isValidEmail(email)) {
+        toast('Check email', 'Please enter a valid email for the estimate.');
+        $('#qqEmail').focus();
+        return;
+      }
+
+      const est = estimateTrip({ country, days, style, group });
+      lastQuickQuote = { country, days: est.d, style, group: est.g, email, month, estimate: est.total };
+
+      qqPrice.textContent = fmtUSD(est.total);
+      qqNotes.textContent = `For ${est.g} traveler${est.g === 1 ? '' : 's'} • ${est.d} days • ${country === 'UG' ? 'Uganda' : country === 'RW' ? 'Rwanda' : 'Uganda + Rwanda'} • ${month}. ${est.note}`;
+      qqResult.classList.remove('hidden');
+      toast('Estimate ready', 'Scroll for details or send to WhatsApp.');
+    });
+
+    qqSend?.addEventListener('click', () => {
+      if (!lastQuickQuote) {
+        toast('Generate estimate', 'Please get an estimate first.');
+        return;
+      }
+      const c = lastQuickQuote.country === 'UG' ? 'Uganda' : lastQuickQuote.country === 'RW' ? 'Rwanda' : 'Uganda + Rwanda';
+      const msg = `Safari estimate request:\n• Country: ${c}\n• Days: ${lastQuickQuote.days}\n• Style: ${lastQuickQuote.style}\n• Group: ${lastQuickQuote.group}\n• Month: ${lastQuickQuote.month}\n• Estimated from: ${fmtUSD(lastQuickQuote.estimate)}\n\nCan you recommend a route + confirm permit availability?`;
+      window.open(waUrl(msg), '_blank', 'noopener,noreferrer');
+    });
+
+    // ---------- Tour filters ----------
+    const filterBtns = $$('.filterBtn');
+    const tourCards = $$('.tourCard');
+
+    const setFilterPressed = (active) => {
+      filterBtns.forEach(btn => {
+        const isActive = btn.dataset.filter === active;
+        btn.setAttribute('aria-pressed', String(isActive));
+        btn.className = isActive
+          ? 'filterBtn focus-ring rounded-full bg-emerald-600 text-white px-4 py-2 text-sm font-semibold shadow-sm'
+          : 'filterBtn focus-ring rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-50 transition shadow-sm';
+      });
+    };
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const f = btn.dataset.filter;
+        setFilterPressed(f);
+        tourCards.forEach(card => {
+          const tags = (card.dataset.tags || '').split(/\s+/).filter(Boolean);
+          const show = f === 'all' || tags.includes(f);
+          card.classList.toggle('hidden', !show);
+        });
+      });
+    });
+
+    // ---------- Destination tabs ----------
+    const destData = {
+      UG: {
+        title: 'Uganda — “Pearl of Africa”',
+        desc: 'Ideal for combining primates with classic savannah parks. More variety across landscapes and generally strong value for longer trips.',
+        top: ['Bwindi gorillas', 'Kibale chimps', 'Murchison Falls', 'Queen Elizabeth', 'Lake Bunyonyi'],
+        best: ['Longer multi-park safaris', 'Value-focused private trips', 'Primate lovers', 'Birding & nature'],
+        note: 'Drive distances can be longer—good planning matters.'
+      },
+      RW: {
+        title: 'Rwanda — “Land of a Thousand Hills”',
+        desc: 'Known for excellent infrastructure, efficient logistics from Kigali, and premium lodge experiences. Great for shorter, high-impact itineraries.',
+        top: ['Volcanoes gorillas', 'Akagera Big Five', 'Nyungwe rainforest', 'Lake Kivu'],
+        best: ['Short luxury escapes', 'Gorillas with easy access', 'Clean, modern city-to-park transfers'],
+        note: 'Gorilla permits are typically higher priced.'
+      },
+      BOTH: {
+        title: 'Combine Uganda + Rwanda',
+        desc: 'Best of both worlds: deep primate time and diverse wildlife, plus Kigali culture and smooth connections.',
+        top: ['Bwindi or Volcanoes', 'Akagera', 'Kigali city', 'Lake Kivu or Bunyonyi'],
+        best: ['Travelers with 9–14 days', 'Photographers', 'Those who want variety'],
+        note: 'We’ll handle border timing and paperwork guidance.'
+      }
+    };
+
+    const destPanel = $('#destPanel');
+    const destTopPicks = $('#destTopPicks');
+    const destBestFor = $('#destBestFor');
+
+    const renderDest = (key) => {
+      const d = destData[key] || destData.UG;
+      destPanel.innerHTML = `
+        <div class="text-sm text-slate-600">Overview</div>
+        <div class="mt-2 text-xl font-head font-semibold text-slate-900">${d.title}</div>
+        <p class="mt-3 text-sm text-slate-600">${d.desc}</p>
+        <p class="mt-4 text-sm text-slate-800"><span class="text-emerald-700 font-semibold">Note:</span> ${d.note}</p>
+      `;
+      destTopPicks.innerHTML = d.top.map(x => `<div class="flex gap-2"><span class="text-emerald-700">•</span><span>${x}</span></div>`).join('');
+      destBestFor.innerHTML = d.best.map(x => `<div class="flex gap-2"><span class="text-emerald-700">•</span><span>${x}</span></div>`).join('');
+    };
+
+    $$('.destTab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const key = btn.dataset.dest;
+        $$('.destTab').forEach(b => {
+          const active = b.dataset.dest === key;
+          b.setAttribute('aria-selected', String(active));
+          b.className = active
+            ? 'destTab focus-ring rounded-full bg-emerald-600 text-white px-4 py-2 text-sm font-semibold shadow-sm'
+            : 'destTab focus-ring rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-50 transition shadow-sm';
+        });
+        renderDest(key);
+      });
+    });
+
+    // ---------- Gallery ----------
+    const galleryItems = [
+      {
+        src: 'https://images.unsplash.com/photo-1549366021-9f761d450615?auto=format&fit=crop&w=1600&q=70',
+        alt: 'Elephants near water',
+        cap: 'Game drives — elephants, buffalo, and big skies'
+      },
+      {
+        src: 'https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=1600&q=70',
+        alt: 'Mountain gorilla close-up',
+        cap: 'Gorilla trekking — one hour, a lifetime memory'
+      },
+      {
+        src: 'https://images.unsplash.com/photo-1528813860492-b76a74bfff8f?auto=format&fit=crop&w=1600&q=70',
+        alt: 'Waterfall and river',
+        cap: 'Waterfalls and rivers — dramatic, photo-ready landscapes'
+      },
+      {
+        src: 'https://images.unsplash.com/photo-1508873699372-7aeab60b44c4?auto=format&fit=crop&w=1600&q=70',
+        alt: 'Safari vehicle in savannah',
+        cap: 'Private 4x4 — flexible stops for sightings'
+      },
+      {
+        src: 'https://images.unsplash.com/photo-1550409175-6c3e2b54a5d4?auto=format&fit=crop&w=1600&q=70',
+        alt: 'Chimpanzee in forest',
+        cap: 'Primate forests — chimps, birds, and ancient trees'
+      },
+      {
+        src: 'https://images.unsplash.com/photo-1540206395-68808572332f?auto=format&fit=crop&w=1600&q=70',
+        alt: 'Lake at sunset',
+        cap: 'Lakeside slow moments — Lake Kivu or Bunyonyi'
+      }
+    ];
+
+    const galleryGrid = $('#galleryGrid');
+    if (galleryGrid) {
+      galleryGrid.innerHTML = galleryItems.map((it, idx) => `
+        <button class="group relative rounded-3xl overflow-hidden border border-slate-200 bg-white focus-ring ring-glow" data-gidx="${idx}" aria-label="Open image: ${it.alt}">
+          <img class="h-56 w-full object-cover group-hover:scale-[1.02] transition duration-300" src="${it.src}" alt="${it.alt}" loading="lazy" />
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/55 via-transparent to-transparent"></div>
+          <div class="absolute bottom-3 left-3 right-3 text-sm text-white">
+            <div class="font-semibold">${it.cap}</div>
+          </div>
+        </button>
+      `).join('');
+    }
+
+    const lightbox = $('#lightbox');
+    const lbImg = $('#lbImg');
+    const lbCap = $('#lbCap');
+
+    function openLightbox(idx) {
+      const it = galleryItems[idx];
+      if (!it) return;
+      lbImg.src = it.src;
+      lbImg.alt = it.alt;
+      lbCap.textContent = it.cap;
+      lightbox.classList.remove('hidden');
+      lightbox.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeOverlays() {
+      [$('#tourModal'), $('#plannerModal'), $('#lightbox')].forEach(m => {
+        if (!m) return;
+        m.classList.add('hidden');
+        m.setAttribute('aria-hidden', 'true');
+      });
+      document.body.style.overflow = '';
+    }
+
+    galleryGrid?.addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-gidx]');
+      if (!btn) return;
+      openLightbox(Number(btn.dataset.gidx));
+    });
+
+    // Overlay close handlers
+    document.addEventListener('click', (e) => {
+      const closeEl = e.target.closest('[data-close="true"]');
+      if (!closeEl) return;
+      closeOverlays();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeOverlays();
+    });
+
+    // ---------- Testimonials ----------
+    const testimonials = [
+      {
+        title: 'Gorillas were the highlight of our lives',
+        body: 'Everything felt calm and organized—from permit handling to the right lodge for our pace. Our guide knew exactly when to leave to avoid traffic and maximize wildlife time.',
+        name: 'Maya R.',
+        meta: 'Uganda + Rwanda • 10 days',
+      },
+      {
+        title: 'Akagera surprised us (Big Five + boat safari!)',
+        body: 'We loved the mix: game drives in Akagera then relaxing by Lake Kivu. The itinerary had breathing room and still packed in incredible sightings.',
+        name: 'Jon & Priya',
+        meta: 'Rwanda • 5 days',
+      },
+      {
+        title: 'Perfect balance of chimps, culture, and comfort',
+        body: 'Chimp trekking in Kibale was thrilling, and the crater lake walks were stunning. Lodges were well chosen and the driver-guide was professional and fun.',
+        name: 'S. Chen',
+        meta: 'Uganda • 7 days',
+      }
+    ];
+
+    let tIndex = 0;
+    const renderTestimonial = (i) => {
+      const t = testimonials[(i + testimonials.length) % testimonials.length];
+      $('#tTitle').textContent = t.title;
+      $('#tBody').textContent = t.body;
+      $('#tName').textContent = t.name;
+      $('#tMeta').textContent = t.meta;
+      $('#tAvatar').textContent = (t.name || '?').trim().split(/\s+/).slice(0,2).map(x => x[0]).join('').toUpperCase();
+    };
+
+    $('#tPrev')?.addEventListener('click', () => { tIndex = (tIndex - 1 + testimonials.length) % testimonials.length; renderTestimonial(tIndex); });
+    $('#tNext')?.addEventListener('click', () => { tIndex = (tIndex + 1) % testimonials.length; renderTestimonial(tIndex); });
+
+    // auto-advance
+    setInterval(() => {
+      const anyOpen = !$('#tourModal').classList.contains('hidden') || !$('#plannerModal').classList.contains('hidden') || !$('#lightbox').classList.contains('hidden');
+      if (anyOpen) return;
+      tIndex = (tIndex + 1) % testimonials.length;
+      renderTestimonial(tIndex);
+    }, 8000);
+
+    // ---------- FAQ ----------
+    const faqItems = [
+      {
+        q: 'Do you arrange gorilla permits?',
+        a: 'We advise on availability and timing, then help you secure permits through the correct channels for your chosen country. Permit availability often determines the best trek date and route.'
+      },
+      {
+        q: 'Is Uganda or Rwanda better for gorilla trekking?',
+        a: 'Both are incredible. Rwanda is very efficient from Kigali and leans premium; Uganda offers more variety and often better value for longer multi-park trips. We’ll match you to the best option for dates and budget.'
+      },
+      {
+        q: 'What’s the best time to go?',
+        a: 'Many travelers choose the drier months (Jun–Sep and Dec–Feb). That said, shoulder seasons can be beautiful and quieter—availability and your priorities matter most.'
+      },
+      {
+        q: 'How fit do I need to be for gorilla trekking?',
+        a: 'Treks range from moderate to challenging depending on the gorilla group location. Rangers can assign groups based on fitness, and porters are highly recommended.'
+      },
+      {
+        q: 'Can you customize tours and add internal flights?',
+        a: 'Yes. We can adjust pace, upgrade lodges, add domestic flights, and include special interests like birding, coffee/tea experiences, or community projects.'
+      }
+    ];
+
+    const faqList = $('#faqList');
+    if (faqList) {
+      faqList.innerHTML = faqItems.map((it, idx) => `
+        <div class="rounded-2xl border border-slate-200 bg-white overflow-hidden ring-glow">
+          <button class="faqBtn w-full text-left px-5 py-4 flex items-center justify-between gap-4 hover:bg-slate-50 transition focus-ring" aria-expanded="false" data-idx="${idx}">
+            <span class="font-semibold">${it.q}</span>
+            <svg class="h-5 w-5 text-slate-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </button>
+          <div class="faqPanel hidden px-5 pb-5 text-sm text-slate-600">${it.a}</div>
+        </div>
+      `).join('');
+
+      faqList.addEventListener('click', (e) => {
+        const btn = e.target.closest('.faqBtn');
+        if (!btn) return;
+        const wrap = btn.parentElement;
+        const panel = wrap.querySelector('.faqPanel');
+        const expanded = btn.getAttribute('aria-expanded') === 'true';
+
+        // collapse others
+        $$('.faqBtn', faqList).forEach(b => {
+          if (b === btn) return;
+          b.setAttribute('aria-expanded', 'false');
+          b.parentElement.querySelector('.faqPanel')?.classList.add('hidden');
+        });
+
+        btn.setAttribute('aria-expanded', String(!expanded));
+        panel.classList.toggle('hidden', expanded);
+      });
+    }
+
+    // ---------- Tour modal ----------
+    const tourDetails = {
+      'Bwindi Gorillas + Kibale Chimps': {
+        bullets: ['Gorilla trek in Bwindi (best sector based on lodge)', 'Chimp trek in Kibale Forest', 'Bigodi walk + crater lake scenery', 'Optional Lake Bunyonyi relax day'],
+        note: 'Permit costs and trek dates vary—book early for peak months.'
+      },
+      'Akagera Big Five + Lake Kivu': {
+        bullets: ['Akagera game drive (Big Five chance)', 'Boat safari on Lake Ihema', 'Kigali city highlights (optional)', 'Lake Kivu relaxation + coffee tasting'],
+        note: 'Ideal for short trips with a mix of wildlife and downtime.'
+      },
+      'Great Lakes Classic (2 Countries)': {
+        bullets: ['Murchison Falls game drives + Nile boat', 'Chimp tracking experience', 'Gorilla trek (Uganda or Rwanda)', 'Kigali cultural experiences'],
+        note: 'We recommend 10–14 days for a comfortable pace.'
+      },
+      'Kibale Chimps + Crater Lakes': {
+        bullets: ['Chimp tracking in Kibale', 'Bigodi wetland walk (great birding)', 'Crater lakes walk & viewpoints', 'Optional Fort Portal food stops'],
+        note: 'Excellent add-on before/after a gorilla trek.'
+      },
+      'Volcanoes Gorilla Trek Express': {
+        bullets: ['Kigali pickup and smooth transfer', 'Gorilla trek at Volcanoes National Park', 'Optional golden monkey trek', 'Genocide Memorial visit (optional)'],
+        note: 'Strong for travelers with limited time who want premium logistics.'
+      },
+      'Murchison Falls Safari': {
+        bullets: ['Morning and afternoon game drives', 'Boat cruise to the base of the falls', 'Hike to the top of the falls (optional)', 'Rhino tracking at Ziwa (optional)'],
+        note: 'Best combined with chimps or gorillas for a fuller safari.'
+      }
+    };
+
+    const tourModal = $('#tourModal');
+    const tmTitle = $('#tmTitle');
+    const tmBullets = $('#tmBullets');
+    const tmNote = $('#tmNote');
+    const tmToQuote = $('#tmToQuote');
+    let activeTour = null;
+
+    $$('.openTour').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const name = btn.dataset.tour;
+        activeTour = name;
+        const d = tourDetails[name] || { bullets: ['Customizable itinerary', 'Private guide and vehicle', 'Lodge options'], note: 'Ask us for the best season and routing.' };
+        tmTitle.textContent = name;
+        tmBullets.innerHTML = d.bullets.map(x => `<li class="flex gap-2"><span class="text-emerald-700">•</span><span>${x}</span></li>`).join('');
+        tmNote.textContent = d.note;
+
+        tourModal.classList.remove('hidden');
+        tourModal.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+      });
+    });
+
+    tmToQuote?.addEventListener('click', () => {
+      closeOverlays();
+      document.location.hash = '#contact';
+      const msg = `I’m interested in the tour: ${activeTour || 'a custom safari'}. Please advise on best dates, permits, and lodge options.`;
+      $('#cMsg').value = msg + '\n\n' + ($('#cMsg').value ? $('#cMsg').value : '');
+      toast('Prefilled', 'We added the tour name to your message.');
+    });
+
+    // ---------- Planner open ----------
+    const plannerModal = $('#plannerModal');
+    const openPlanner = () => {
+      plannerModal.classList.remove('hidden');
+      plannerModal.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+      $('#pDays').focus();
+    };
+
+    $('#openPlanner')?.addEventListener('click', openPlanner);
+    $('#openPlanner2')?.addEventListener('click', openPlanner);
+    $('#openPlanner3')?.addEventListener('click', openPlanner);
+
+    // Quote buttons scroll to contact
+    const openQuoteScroll = () => {
+      closeMobileMenu();
+      document.location.hash = '#contact';
+      setTimeout(() => $('#cName')?.focus(), 250);
+    };
+    ['openQuote','openQuoteMobile','openQuote3','openQuote4'].forEach(id => {
+      document.getElementById(id)?.addEventListener('click', openQuoteScroll);
+    });
+
+    // ---------- Planner ----------
+    const pDays = $('#pDays');
+    const pDaysLabel = $('#pDaysLabel');
+    const pTitle = $('#pTitle');
+    const pPrice = $('#pPrice');
+    const pSummary = $('#pSummary');
+    const pDaysList = $('#pDaysList');
+
+    pDays?.addEventListener('input', () => {
+      pDaysLabel.textContent = pDays.value;
+      pTitle.textContent = `${pDays.value}-day safari (sample)`;
+    });
+
+    const itineraryTemplates = {
+      UG: {
+        start: 'Entebbe / Kampala',
+        blocks: {
+          gorilla: ['Bwindi Impenetrable Forest', 'Gorilla trekking day'],
+          chimp: ['Kibale Forest', 'Chimp trekking + Bigodi walk'],
+          game: ['Murchison Falls NP', 'Game drive + Nile boat'],
+          lake: ['Lake Bunyonyi', 'Relaxation + canoeing'],
+          culture: ['Local markets & community visit', 'Coffee/food experience']
+        }
+      },
+      RW: {
+        start: 'Kigali',
+        blocks: {
+          gorilla: ['Volcanoes NP', 'Gorilla trekking day'],
+          chimp: ['Nyungwe Forest', 'Canopy walk + primate time'],
+          game: ['Akagera NP', 'Game drive + boat safari'],
+          lake: ['Lake Kivu', 'Relaxation + sunset cruise'],
+          culture: ['Kigali city highlights', 'Museum / memorial visit']
+        }
+      },
+      BOTH: {
+        start: 'Kigali or Entebbe',
+        blocks: {
+          gorilla: ['Bwindi or Volcanoes', 'Gorilla trekking day'],
+          chimp: ['Kibale or Nyungwe', 'Chimp trekking / canopy walk'],
+          game: ['Murchison / Queen Elizabeth / Akagera', 'Game drive + boat safari'],
+          lake: ['Lake Kivu or Bunyonyi', 'Relaxation day'],
+          culture: ['Kigali & community experiences', 'Food / coffee route']
+        }
+      }
+    };
+
+    function generatePlan({ country, days, interests, style }) {
+      const d = Math.max(3, Math.min(16, Number(days) || 8));
+      const t = itineraryTemplates[country] || itineraryTemplates.UG;
+
+      const hasGorillas = interests.includes('gorilla');
+      const permit = hasGorillas ? (permitAdders[country] || 0) : 0;
+
+      const perDay = basePerDay[style] || basePerDay.mid;
+      const total = Math.round((perDay * d * (countryMultiplier[country] || 1)) + permit);
+
+      const dayItems = [];
+      dayItems.push(`Arrival & briefing in ${t.start}`);
+
+      const chosenBlocks = [];
+      const priority = ['game','chimp','gorilla','lake','culture'];
+      const orderedInterests = priority.filter(x => interests.includes(x));
+
+      orderedInterests.forEach(key => {
+        const blk = t.blocks[key];
+        if (blk) chosenBlocks.push(...blk);
+      });
+
+      while (dayItems.length < d - 1 && chosenBlocks.length) {
+        dayItems.push(chosenBlocks.shift());
+      }
+
+      while (dayItems.length < d - 1) {
+        dayItems.push('Scenic drive + lodge time (flex day)');
+      }
+
+      dayItems.push('Departure (airport transfer)');
+
+      const cName = country === 'UG' ? 'Uganda' : country === 'RW' ? 'Rwanda' : 'Uganda + Rwanda';
+      const interestLabel = interests.length ? interests.map(s => s[0].toUpperCase() + s.slice(1)).join(', ') : 'balanced highlights';
+      const summary = `A ${d}-day ${cName} sample route focused on ${interestLabel}. We’ll refine it around permit dates, your preferred lodge category, and your pacing.`;
+
+      return { days: d, total, summary, dayItems };
+    }
+
+    const plannerForm = $('#plannerForm');
+    let lastPlan = null;
+
+    plannerForm?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const country = $('#pCountry').value;
+      const days = $('#pDays').value;
+      const style = $('#pStyle').value;
+      const interests = $$('#plannerForm input[type="checkbox"]:checked').map(x => x.value);
+
+      const plan = generatePlan({ country, days, interests, style });
+      lastPlan = { country, days: plan.days, style, interests, estimate: plan.total, dayItems: plan.dayItems };
+
+      pTitle.textContent = `${plan.days}-day safari (sample)`;
+      pPrice.textContent = fmtUSD(plan.total);
+      pSummary.textContent = plan.summary;
+      pDaysList.innerHTML = plan.dayItems.map((x, i) => `<li class="flex gap-3"><span class="text-slate-500">Day ${i+1}:</span><span>${x}</span></li>`).join('');
+
+      toast('Plan generated', 'You can send it to WhatsApp or request a full proposal.');
+    });
+
+    $('#plannerWhatsApp')?.addEventListener('click', () => {
+      if (!lastPlan) {
+        toast('Generate a plan', 'Click “Generate plan” first.');
+        return;
+      }
+      const cName = lastPlan.country === 'UG' ? 'Uganda' : lastPlan.country === 'RW' ? 'Rwanda' : 'Uganda + Rwanda';
+      const msg = `Sample itinerary request:\n• Country: ${cName}\n• Days: ${lastPlan.days}\n• Style: ${lastPlan.style}\n• Interests: ${lastPlan.interests.join(', ') || 'balanced'}\n• Estimated from: ${fmtUSD(lastPlan.estimate)}\n\nDay-by-day:\n${lastPlan.dayItems.map((x,i)=>`Day ${i+1}: ${x}`).join('\n')}\n\nPlease refine this around permit availability and lodge options.`;
+      window.open(waUrl(msg), '_blank', 'noopener,noreferrer');
+    });
+
+    // ---------- Contact form (demo submit) ----------
+    const contactForm = $('#contactForm');
+    const contactStatus = $('#contactStatus');
+
+    contactForm?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = $('#cName').value.trim();
+      const email = $('#cEmail').value.trim();
+      const country = $('#cCountry').value;
+      const month = $('#cMonth').value.trim();
+      const msg = $('#cMsg').value.trim();
+
+      if (!name) { toast('Missing name', 'Please enter your name.'); $('#cName').focus(); return; }
+      if (!isValidEmail(email)) { toast('Invalid email', 'Please enter a valid email.'); $('#cEmail').focus(); return; }
+      if (!country) { toast('Select destination', 'Choose Uganda, Rwanda, or both.'); $('#cCountry').focus(); return; }
+      if (!msg) { toast('Add message', 'Tell us what you want to see and your dates.'); $('#cMsg').focus(); return; }
+
+      const text = `Thanks ${name}! We received your inquiry for ${country}${month ? ` (${month})` : ''}.\n\nIn a real site this would send an email. For faster planning, you can also message us on WhatsApp with this same request.`;
+      contactStatus.classList.remove('hidden');
+      contactStatus.classList.remove('text-red-700');
+      contactStatus.classList.add('text-emerald-900');
+      contactStatus.innerHTML = `
+        <div class="font-semibold">Inquiry saved (demo)</div>
+        <div class="mt-2 text-slate-700 whitespace-pre-line">${text}</div>
+        <div class="mt-4">
+          <a class="inline-flex items-center justify-center rounded-full border border-emerald-200 bg-emerald-50 px-5 py-2.5 font-semibold text-emerald-900 hover:bg-emerald-100 transition focus-ring shadow-sm" target="_blank" rel="noopener noreferrer" href="${waUrl(`Safari inquiry:\nName: ${name}\nEmail: ${email}\nDestination: ${country}\nMonth: ${month || 'Flexible'}\nMessage: ${msg}`)}">Send via WhatsApp</a>
+        </div>
+      `;
+
+      toast('Inquiry saved', 'You can send the same details to WhatsApp for quicker replies.');
+      contactForm.reset();
+    });
+
+    // ---------- Init ----------
+    $('#year').textContent = new Date().getFullYear();
+    setWhatsAppLinks();
+    renderDest('UG');
+    renderTestimonial(0);
+
+    // Ensure clicking internal links closes overlays
+    document.addEventListener('click', (e) => {
+      const a = e.target.closest('a[href^="#"]');
+      if (!a) return;
+      closeOverlays();
+      closeMobileMenu();
+    });
+
+</script>
+
+
+  </body>
+  </html>
